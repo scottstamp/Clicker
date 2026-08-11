@@ -1,0 +1,562 @@
+/c/mingw-w64-x86_64-arm-none-eabi/bin/arm-none-eabi-gcc -O3 -g3 -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfloat-abi=hard -mfpu=fpv4-sp-d16 -DNRF52840_XXAA -DSOFTDEVICE_PRESENT -DS140 -DNRF_SDH_BLE_TOTAL_LINK_COUNT=1 -Wall -Werror -ffunction-sections -fdata-sections -fno-strict-aliasing -fno-builtin -fshort-enums -I. -I/c/nRF5_SDK_17.1.0/components/nrf_ble_qwr -I/c/nRF5_SDK_17.1.0/components/libraries/strerror -I/c/nRF5_SDK_17.1.0/components/softdevice/s140/headers -I/c/nRF5_SDK_17.1.0/components/softdevice/s140/headers/nrf52 -I/c/nRF5_SDK_17.1.0/components/libraries/util -I/c/nRF5_SDK_17.1.0/components/libraries/balloc -I/c/nRF5_SDK_17.1.0/components/libraries/ringbuf -I/c/nRF5_SDK_17.1.0/components/libraries/bsp -I/c/nRF5_SDK_17.1.0/components/libraries/log -I/c/nRF5_SDK_17.1.0/components/libraries/log/src -I/c/nRF5_SDK_17.1.0/components/libraries/button -I/c/nRF5_SDK_17.1.0/components/libraries/memobj -I/c/nRF5_SDK_17.1.0/components/libraries/atomic -I/c/nRF5_SDK_17.1.0/components/libraries/atomic_fifo -I/c/nRF5_SDK_17.1.0/components/libraries/pwr_mgmt -I/c/nRF5_SDK_17.1.0/components/libraries/timer -I/c/nRF5_SDK_17.1.0/components/softdevice/common -I/c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_bas -I/c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_dis -I/c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_hids -I/c/nRF5_SDK_17.1.0/components/ble/ble_advertising -I/c/nRF5_SDK_17.1.0/components/ble/common -I/c/nRF5_SDK_17.1.0/components/ble/nrf_ble_gatt -I/c/nRF5_SDK_17.1.0/components/ble/peer_manager -I/c/nRF5_SDK_17.1.0/integration/nrfx -I/c/nRF5_SDK_17.1.0/integration/nrfx/legacy -I/c/nRF5_SDK_17.1.0/modules/nrfx -I/c/nRF5_SDK_17.1.0/modules/nrfx/hal -I/c/nRF5_SDK_17.1.0/modules/nrfx/drivers/include -I/c/nRF5_SDK_17.1.0/modules/nrfx/mdk -I/c/nRF5_SDK_17.1.0/components/libraries/experimental_section_vars -I/c/nRF5_SDK_17.1.0/components/libraries/delay -I/c/nRF5_SDK_17.1.0/components/libraries/scheduler -I/c/nRF5_SDK_17.1.0/components/libraries/mutex -I/c/nRF5_SDK_17.1.0/external/fprintf -I/c/nRF5_SDK_17.1.0/external/segger_rtt -I/c/nRF5_SDK_17.1.0/components/toolchain/cmsis/include main.c battery_saadc.c button_handler.c ble_hid_remote.c /c/nRF5_SDK_17.1.0/modules/nrfx/mdk/gcc_startup_nrf52840.S /c/nRF5_SDK_17.1.0/modules/nrfx/mdk/system_nrf52840.c /c/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c /c/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_serial.c /c/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_default_backends.c /c/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c /c/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_str_formatter.c /c/nRF5_SDK_17.1.0/components/libraries/button/app_button.c /c/nRF5_SDK_17.1.0/components/libraries/util/app_error.c /c/nRF5_SDK_17.1.0/components/libraries/util/app_error_handler_gcc.c /c/nRF5_SDK_17.1.0/components/libraries/util/app_error_weak.c /c/nRF5_SDK_17.1.0/components/libraries/scheduler/app_scheduler.c /c/nRF5_SDK_17.1.0/components/libraries/timer/app_timer2.c /c/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c /c/nRF5_SDK_17.1.0/components/libraries/util/app_util_platform.c /c/nRF5_SDK_17.1.0/components/libraries/pwr_mgmt/nrf_pwr_mgmt.c /c/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.c /c/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.c /c/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.c /c/nRF5_SDK_17.1.0/components/libraries/atomic/nrf_atomic.c /c/nRF5_SDK_17.1.0/components/libraries/atomic_fifo/nrf_atfifo.c /c/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.c /c/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c /c/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c /c/nRF5_SDK_17.1.0/components/ble/common/ble_advdata.c /c/nRF5_SDK_17.1.0/components/ble/common/ble_srv_common.c /c/nRF5_SDK_17.1.0/components/ble/ble_advertising/ble_advertising.c /c/nRF5_SDK_17.1.0/components/ble/nrf_ble_gatt/nrf_ble_gatt.c /c/nRF5_SDK_17.1.0/components/ble/nrf_ble_qwr/nrf_ble_qwr.c /c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_bas/ble_bas.c /c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_dis/ble_dis.c /c/nRF5_SDK_17.1.0/components/ble/ble_services/ble_hids/ble_hids.c /c/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c /c/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager_handler.c /c/nRF5_SDK_17.1.0/components/ble/peer_manager/pm_buffer.c /c/nRF5_SDK_17.1.0/components/ble/peer_manager/security_dispatcher.c /c/nRF5_SDK_17.1.0/components/ble/peer_manager/security_manager.c /c/nRF5_SDK_17.1.0/modules/nrfx/drivers/src/nrfx_saadc.c /c/nRF5_SDK_17.1.0/modules/nrfx/drivers/src/nrfx_gpiote.c /c/nRF5_SDK_17.1.0/modules/nrfx/drivers/src/nrfx_clock.c -O3 -g3 -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfloat-abi=hard -mfpu=fpv4-sp-d16 -DNRF52840_XXAA -DSOFTDEVICE_PRESENT -DS140 -DNRF_SDH_BLE_TOTAL_LINK_COUNT=1 -Wall -Werror -ffunction-sections -fdata-sections -fno-strict-aliasing -fno-builtin -fshort-enums -Wl,--gc-sections --specs=nano.specs -o _build/nrf52840_xxaa.out
+In file included from C:/nRF5_SDK_17.1.0/integration/nrfx/nrfx_glue.h:71,
+                 from C:/nRF5_SDK_17.1.0/modules/nrfx/nrfx.h:46,
+                 from C:/nRF5_SDK_17.1.0/modules/nrfx/hal/nrf_gpio.h:44,
+                 from main.c:5:
+main.c: In function 'log_init':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:55:43: error: 'NRF_LOG_TIMESTAMP_DEFAULT_FREQUENCY' undeclared (first use in this function); did you mean 'LOG_TIMESTAMP_DEFAULT_FREQUENCY'?
+   55 | #define LOG_TIMESTAMP_DEFAULT_FREQUENCY ((NRF_LOG_TIMESTAMP_DEFAULT_FREQUENCY == 0) ?              \
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:632:32: note: in definition of macro 'GET_VA_ARG_1_'
+  632 | #define GET_VA_ARG_1_(a1, ...) a1
+      |                                ^~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:22: note: in expansion of macro 'GET_VA_ARG_1'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                      ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:641:31: note: in expansion of macro 'GET_ARGS_AFTER_1_'
+  641 | #define GET_ARGS_AFTER_1(...) GET_ARGS_AFTER_1_(__VA_ARGS__, ) // Make sure that also for 1 argument it works
+      |                               ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:35: note: in expansion of macro 'GET_ARGS_AFTER_1'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                                   ^~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:65: note: in expansion of macro 'LOG_TIMESTAMP_DEFAULT_FREQUENCY'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/nrf_log_ctrl.h:81:27: note: in expansion of macro 'NRF_LOG_INTERNAL_INIT'
+   81 | #define NRF_LOG_INIT(...) NRF_LOG_INTERNAL_INIT(__VA_ARGS__)
+      |                           ^~~~~~~~~~~~~~~~~~~~~
+main.c:36:27: note: in expansion of macro 'NRF_LOG_INIT'
+   36 |     ret_code_t err_code = NRF_LOG_INIT(NULL);
+      |                           ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:55:43: note: each undeclared identifier is reported only once for each function it appears in
+   55 | #define LOG_TIMESTAMP_DEFAULT_FREQUENCY ((NRF_LOG_TIMESTAMP_DEFAULT_FREQUENCY == 0) ?              \
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:632:32: note: in definition of macro 'GET_VA_ARG_1_'
+  632 | #define GET_VA_ARG_1_(a1, ...) a1
+      |                                ^~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:22: note: in expansion of macro 'GET_VA_ARG_1'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                      ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:641:31: note: in expansion of macro 'GET_ARGS_AFTER_1_'
+  641 | #define GET_ARGS_AFTER_1(...) GET_ARGS_AFTER_1_(__VA_ARGS__, ) // Make sure that also for 1 argument it works
+      |                               ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:35: note: in expansion of macro 'GET_ARGS_AFTER_1'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                                   ^~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_ctrl_internal.h:64:65: note: in expansion of macro 'LOG_TIMESTAMP_DEFAULT_FREQUENCY'
+   64 |                      GET_VA_ARG_1(GET_ARGS_AFTER_1(__VA_ARGS__, LOG_TIMESTAMP_DEFAULT_FREQUENCY)))
+      |                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/nrf_log_ctrl.h:81:27: note: in expansion of macro 'NRF_LOG_INTERNAL_INIT'
+   81 | #define NRF_LOG_INIT(...) NRF_LOG_INTERNAL_INIT(__VA_ARGS__)
+      |                           ^~~~~~~~~~~~~~~~~~~~~
+main.c:36:27: note: in expansion of macro 'NRF_LOG_INIT'
+   36 |     ret_code_t err_code = NRF_LOG_INIT(NULL);
+      |                           ^~~~~~~~~~~~
+In file included from battery_saadc.c:3:
+battery_saadc.c: In function 'battery_saadc_init':
+C:/nRF5_SDK_17.1.0/modules/nrfx/drivers/include/nrfx_saadc.h:70:51: error: 'NRFX_SAADC_CONFIG_OVERSAMPLE' undeclared (first use in this function)
+   70 |     .oversample         = (nrf_saadc_oversample_t)NRFX_SAADC_CONFIG_OVERSAMPLE, \
+      |                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+battery_saadc.c:23:40: note: in expansion of macro 'NRFX_SAADC_DEFAULT_CONFIG'
+   23 |     nrfx_saadc_config_t saadc_config = NRFX_SAADC_DEFAULT_CONFIG;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/modules/nrfx/drivers/include/nrfx_saadc.h:70:51: note: each undeclared identifier is reported only once for each function it appears in
+   70 |     .oversample         = (nrf_saadc_oversample_t)NRFX_SAADC_CONFIG_OVERSAMPLE, \
+      |                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+battery_saadc.c:23:40: note: in expansion of macro 'NRFX_SAADC_DEFAULT_CONFIG'
+   23 |     nrfx_saadc_config_t saadc_config = NRFX_SAADC_DEFAULT_CONFIG;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/modules/nrfx/drivers/include/nrfx_saadc.h:71:27: error: 'NRFX_SAADC_CONFIG_IRQ_PRIORITY' undeclared (first use in this function); did you mean 'APP_TIMER_CONFIG_IRQ_PRIORITY'?
+   71 |     .interrupt_priority = NRFX_SAADC_CONFIG_IRQ_PRIORITY,                       \
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+battery_saadc.c:23:40: note: in expansion of macro 'NRFX_SAADC_DEFAULT_CONFIG'
+   23 |     nrfx_saadc_config_t saadc_config = NRFX_SAADC_DEFAULT_CONFIG;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/modules/nrfx/drivers/include/nrfx_saadc.h:72:27: error: 'NRFX_SAADC_CONFIG_LP_MODE' undeclared (first use in this function); did you mean 'NRFX_SAADC_CONFIG_RESOLUTION'?
+   72 |     .low_power_mode     = NRFX_SAADC_CONFIG_LP_MODE                             \
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~
+battery_saadc.c:23:40: note: in expansion of macro 'NRFX_SAADC_DEFAULT_CONFIG'
+   23 |     nrfx_saadc_config_t saadc_config = NRFX_SAADC_DEFAULT_CONFIG;
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~
+ble_hid_remote.c:8:10: fatal error: nrf_ble_qwr.h: No such file or directory
+    8 | #include "nrf_ble_qwr.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:47:
+C:/nRF5_SDK_17.1.0/external/segger_rtt/SEGGER_RTT_Conf.h:85:46: error: 'SEGGER_RTT_CONFIG_MAX_NUM_UP_BUFFERS' undeclared here (not in a function); did you mean 'SEGGER_RTT_MAX_NUM_UP_BUFFERS'?
+   85 | #define SEGGER_RTT_MAX_NUM_UP_BUFFERS       (SEGGER_RTT_CONFIG_MAX_NUM_UP_BUFFERS)      // Max. number of up-buffers (T->H) available on this target    (Default: 3)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/external/segger_rtt/SEGGER_RTT.h:121:31: note: in expansion of macro 'SEGGER_RTT_MAX_NUM_UP_BUFFERS'
+  121 |   SEGGER_RTT_BUFFER_UP    aUp[SEGGER_RTT_MAX_NUM_UP_BUFFERS];       // Up buffers, transferring information up from target via debug probe to host
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/external/segger_rtt/SEGGER_RTT_Conf.h:86:46: error: 'SEGGER_RTT_CONFIG_MAX_NUM_DOWN_BUFFERS' undeclared here (not in a function); did you mean 'SEGGER_RTT_MAX_NUM_DOWN_BUFFERS'?
+   86 | #define SEGGER_RTT_MAX_NUM_DOWN_BUFFERS     (SEGGER_RTT_CONFIG_MAX_NUM_DOWN_BUFFERS)    // Max. number of down-buffers (H->T) available on this target  (Default: 3)
+      |                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/external/segger_rtt/SEGGER_RTT.h:122:33: note: in expansion of macro 'SEGGER_RTT_MAX_NUM_DOWN_BUFFERS'
+  122 |   SEGGER_RTT_BUFFER_DOWN  aDown[SEGGER_RTT_MAX_NUM_DOWN_BUFFERS];   // Down buffers, transferring information down from host via debug probe to target
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:52:30: error: 'NRF_LOG_BACKEND_RTT_TEMP_BUFFER_SIZE' undeclared here (not in a function)
+   52 | static uint8_t m_string_buff[NRF_LOG_BACKEND_RTT_TEMP_BUFFER_SIZE];
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c: In function 'serial_tx':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:65:37: error: 'NRF_LOG_BACKEND_RTT_TX_RETRY_CNT' undeclared (first use in this function); did you mean 'NRF_LOG_BACKEND_RTT_DEF'?
+   65 |         uint32_t watchdog_counter = NRF_LOG_BACKEND_RTT_TX_RETRY_CNT;
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                     NRF_LOG_BACKEND_RTT_DEF
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:65:37: note: each undeclared identifier is reported only once for each function it appears in
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:89:34: error: 'NRF_LOG_BACKEND_RTT_TX_RETRY_DELAY_MS' undeclared (first use in this function)
+   89 |                     nrf_delay_ms(NRF_LOG_BACKEND_RTT_TX_RETRY_DELAY_MS);
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c: At top level:
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_backend_rtt.c:52:16: error: 'm_string_buff' defined but not used [-Werror=unused-variable]
+   52 | static uint8_t m_string_buff[NRF_LOG_BACKEND_RTT_TEMP_BUFFER_SIZE];
+      |                ^~~~~~~~~~~~~
+cc1.exe: all warnings being treated as errors
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/util/sdk_common.h:61,
+                 from C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:40:
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:55:16: error: 'NRF_LOG_BUFSIZE' undeclared here (not in a function); did you mean 'NRF_LOG_PUSH'?
+   55 | STATIC_ASSERT((NRF_LOG_BUFSIZE % 4) == 0);
+      |                ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:55:1: note: in expansion of macro 'STATIC_ASSERT'
+   55 | STATIC_ASSERT((NRF_LOG_BUFSIZE % 4) == 0);
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:55:15: error: expression in static assertion is not an integer
+   55 | STATIC_ASSERT((NRF_LOG_BUFSIZE % 4) == 0);
+      |               ^
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:55:1: note: in expansion of macro 'STATIC_ASSERT'
+   55 | STATIC_ASSERT((NRF_LOG_BUFSIZE % 4) == 0);
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:346:28: error: expression in static assertion is not an integer
+  346 | #define IS_POWER_OF_TWO(A) ( ((A) != 0) && ((((A) - 1) & (A)) == 0) )
+      |                            ^
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:56:1: note: in expansion of macro 'STATIC_ASSERT'
+   56 | STATIC_ASSERT(IS_POWER_OF_TWO(NRF_LOG_BUFSIZE));
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:56:15: note: in expansion of macro 'IS_POWER_OF_TWO'
+   56 | STATIC_ASSERT(IS_POWER_OF_TWO(NRF_LOG_BUFSIZE));
+      |               ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:67:2: error: #warning "NRF_LOG_BUFSIZE too small, significant number of logs may be lost." [-Werror=cpp]
+   67 | #warning "NRF_LOG_BUFSIZE too small, significant number of logs may be lost."
+      |  ^~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:34: error: 'NRF_LOG_MSGPOOL_ELEMENT_SIZE' undeclared here (not in a function); did you mean 'NRF_BALLOC_ELEMENT_SIZE'?
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:94:5: note: in expansion of macro 'STATIC_ASSERT'
+   94 |     STATIC_ASSERT((_chunk_size) > sizeof(uint32_t));                                  \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:94:19: error: expression in static assertion is not an integer
+   94 |     STATIC_ASSERT((_chunk_size) > sizeof(uint32_t));                                  \
+      |                   ^
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:94:5: note: in expansion of macro 'STATIC_ASSERT'
+   94 |     STATIC_ASSERT((_chunk_size) > sizeof(uint32_t));                                  \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:64: error: 'NRF_LOG_MSGPOOL_ELEMENT_COUNT' undeclared here (not in a function)
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUN
+);
+      |                                                                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:197:5: note: in expansion of macro 'STATIC_ASSERT'
+  197 |     STATIC_ASSERT((_pool_size) <= UINT8_MAX);
+    \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:230:13: note: in expansion of macro 'NRF_BALLOC_DBG_DEF'
+  230 |             NRF_BALLOC_DBG_DEF(_name, _element_size, _pool_size, NRF_BALLOC_DEFAULT_DEBUG_FLAGS)
+      |             ^~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:95:5: note: in expansion of macro 'NRF_BALLOC_DEF'
+   95 |     NRF_BALLOC_DEF(_name, ((_chunk_size)+NRF_MEMOBJ_STD_HEADER_SIZE), (_pool_size))
+      |     ^~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:197:19: error: expression in static assertion is not an integer
+  197 |     STATIC_ASSERT((_pool_size) <= UINT8_MAX);
+    \
+      |                   ^
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:197:5: note: in expansion of macro 'STATIC_ASSERT'
+  197 |     STATIC_ASSERT((_pool_size) <= UINT8_MAX);
+    \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:230:13: note: in expansion of macro 'NRF_BALLOC_DBG_DEF'
+  230 |             NRF_BALLOC_DBG_DEF(_name, _element_size, _pool_size, NRF_BALLOC_DEFAULT_DEBUG_FLAGS)
+      |             ^~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:95:5: note: in expansion of macro 'NRF_BALLOC_DEF'
+   95 |     NRF_BALLOC_DEF(_name, ((_chunk_size)+NRF_MEMOBJ_STD_HEADER_SIZE), (_pool_size))
+      |     ^~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:71:37: error: 'NRF_LOG_STR_PUSH_BUFFER_SIZE' undeclared here (not in a function)
+   71 | NRF_RINGBUF_DEF(m_log_push_ringbuf, NRF_LOG_STR_PUSH_BUFFER_SIZE);
+      |                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.h:87:5: note: in expansion of macro 'STATIC_ASSERT'
+   87 |     STATIC_ASSERT(IS_POWER_OF_TWO(_size));                                    \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.h:87:19: note: in expansion of macro 'IS_POWER_OF_TWO'
+   87 |     STATIC_ASSERT(IS_POWER_OF_TWO(_size));                                    \
+      |                   ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:71:1: note: in expansion of macro 'NRF_RINGBUF_DEF'
+   71 | NRF_RINGBUF_DEF(m_log_push_ringbuf, NRF_LOG_STR_PUSH_BUFFER_SIZE);
+      | ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:346:28: error: expression in static assertion is not an integer
+  346 | #define IS_POWER_OF_TWO(A) ( ((A) != 0) && ((((A) - 1) & (A)) == 0) )
+      |                            ^
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:259:25: note: in expansion of macro 'STATIC_ASSERT_SIMPLE'
+  259 |                         STATIC_ASSERT_SIMPLE(__VA_ARGS__))
+      |                         ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.h:87:5: note: in expansion of macro 'STATIC_ASSERT'
+   87 |     STATIC_ASSERT(IS_POWER_OF_TWO(_size));                                    \
+      |     ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.h:87:19: note: in expansion of macro 'IS_POWER_OF_TWO'
+   87 |     STATIC_ASSERT(IS_POWER_OF_TWO(_size));                                    \
+      |                   ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:71:1: note: in expansion of macro 'NRF_RINGBUF_DEF'
+   71 | NRF_RINGBUF_DEF(m_log_push_ringbuf, NRF_LOG_STR_PUSH_BUFFER_SIZE);
+      | ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c: In function 'nrf_log_init':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:127:31: error: 'NRF_LOG_DEFERRED' undeclared (first use in this function); did you mean 'NRF_LOG_ENABLED'?
+  127 |     m_log_data.autoflush    = NRF_LOG_DEFERRED ? false : true;
+      |                               ^~~~~~~~~~~~~~~~
+      |                               NRF_LOG_ENABLED
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:127:31: note: each undeclared identifier is reported only once for each function it appears in
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c: In function 'buf_prealloc':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:472:13: error: 'NRF_LOG_ALLOW_OVERFLOW' undeclared (first use in this function)
+  472 |         if (NRF_LOG_ALLOW_OVERFLOW)
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c: In function 'nrf_log_frontend_dequeue':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:846:13: error: 'NRF_LOG_ALLOW_OVERFLOW' undeclared (first use in this function)
+  846 |         if (NRF_LOG_ALLOW_OVERFLOW && m_log_data.log_skipped)
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/util/sdk_common.h:57:
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c: At top level:
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:71:17: error: 'm_log_push_ringbuf_buf' defined but not used [-Werror=unused-variable]
+   71 | NRF_RINGBUF_DEF(m_log_push_ringbuf, NRF_LOG_STR_PUSH_BUFFER_SIZE);
+      |                 ^~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/nordic_common.h:118:31: note: in definition of macro 'CONCAT_2_'
+  118 | #define CONCAT_2_(p1, p2)     p1##p2
+      |                               ^~
+C:/nRF5_SDK_17.1.0/components/libraries/ringbuf/nrf_ringbuf.h:88:20: note: in expansion of macro 'CONCAT_2'
+   88 |     static uint8_t CONCAT_2(_name,_buf)[_size];                               \
+      |                    ^~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:71:1: note: in expansion of macro 'NRF_RINGBUF_DEF'
+   71 | NRF_RINGBUF_DEF(m_log_push_ringbuf, NRF_LOG_STR_PUSH_BUFFER_SIZE);
+      | ^~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:21: error: 'log_mempool_nrf_balloc_pool_mem' defined but not used [-Werror=unused-variable]
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      |                     ^~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/nordic_common.h:118:31: note: in definition of macro 'CONCAT_2_'
+  118 | #define CONCAT_2_(p1, p2)     p1##p2
+      |                               ^~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:199:33: note: in expansion of macro 'CONCAT_2'
+  199 |     static uint32_t             CONCAT_2(_name,_nrf_balloc_pool_mem)
+    \
+      |                                 ^~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:230:13: note: in expansion of macro 'NRF_BALLOC_DBG_DEF'
+  230 |             NRF_BALLOC_DBG_DEF(_name, _element_size, _pool_size, NRF_BALLOC_DEFAULT_DEBUG_FLAGS)
+      |             ^~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:95:5: note: in expansion of macro 'NRF_BALLOC_DEF'
+   95 |     NRF_BALLOC_DEF(_name, ((_chunk_size)+NRF_MEMOBJ_STD_HEADER_SIZE), (_pool_size))
+      |     ^~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:21: error: 'log_mempool_nrf_balloc_pool_stack' defined but not used [-Werror=unused-variable]
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      |                     ^~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/nordic_common.h:118:31: note: in definition of macro 'CONCAT_2_'
+  118 | #define CONCAT_2_(p1, p2)     p1##p2
+      |                               ^~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:198:33: note: in expansion of macro 'CONCAT_2'
+  198 |     static uint8_t              CONCAT_2(_name, _nrf_balloc_pool_stack)[(_pool_size)];          \
+      |                                 ^~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/balloc/nrf_balloc.h:230:13: note: in expansion of macro 'NRF_BALLOC_DBG_DEF'
+  230 |             NRF_BALLOC_DBG_DEF(_name, _element_size, _pool_size, NRF_BALLOC_DEFAULT_DEBUG_FLAGS)
+      |             ^~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/memobj/nrf_memobj.h:95:5: note: in expansion of macro 'NRF_BALLOC_DEF'
+   95 |     NRF_BALLOC_DEF(_name, ((_chunk_size)+NRF_MEMOBJ_STD_HEADER_SIZE), (_pool_size))
+      |     ^~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_frontend.c:70:1: note: in expansion of macro 'NRF_MEMOBJ_POOL_DEF'
+   70 | NRF_MEMOBJ_POOL_DEF(log_mempool, NRF_LOG_MSGPOOL_ELEMENT_SIZE, NRF_LOG_MSGPOOL_ELEMENT_COUNT);
+      | ^~~~~~~~~~~~~~~~~~~
+cc1.exe: all warnings being treated as errors
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_str_formatter.c: In function 'timestamp_print':
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_str_formatter.c:87:13: error: 'NRF_LOG_STR_FORMATTER_TIMESTAMP_FORMAT_ENABLED' undeclared (first use in this function)
+   87 |         if (NRF_LOG_STR_FORMATTER_TIMESTAMP_FORMAT_ENABLED)
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/log/src/nrf_log_str_formatter.c:87:13: note: each undeclared identifier is reported only once for each function it appears in
+C:/nRF5_SDK_17.1.0/components/libraries/timer/app_timer2.c:42:10: fatal error: nrf_sortlist.h: No such file or directory
+   42 | #include "nrf_sortlist.h"
+      |          ^~~~~~~~~~~~~~~~
+compilation terminated.
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c: In function 'drv_rtc_init':
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:93:13: error: array subscript <unknown> is outside array bounds of 'drv_rtc_cb_t[0]' [-Werror=array-bounds=]
+   93 |     if (m_cb[p_instance->instance_id].state != NRFX_DRV_STATE_UNINITIALIZED)
+      |         ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:75:26: note: while referencing 'm_cb'
+   75 | static drv_rtc_cb_t      m_cb[DRV_RTC_ENABLED_COUNT];
+      |                          ^~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:104:9: error: array subscript <unknown> is outside array bounds of 'drv_rtc_cb_t[0]' [-Werror=array-bounds=]
+  104 |     m_cb[p_instance->instance_id].state = NRFX_DRV_STATE_INITIALIZED;
+      |     ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:75:26: note: while referencing 'm_cb'
+   75 | static drv_rtc_cb_t      m_cb[DRV_RTC_ENABLED_COUNT];
+      |                          ^~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:105:9: error: array subscript <unknown> is outside array bounds of 'drv_rtc_cb_t[0]' [-Werror=array-bounds=]
+  105 |     m_cb[p_instance->instance_id].p_instance = p_instance;
+      |     ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:75:26: note: while referencing 'm_cb'
+   75 | static drv_rtc_cb_t      m_cb[DRV_RTC_ENABLED_COUNT];
+      |                          ^~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c: In function 'drv_rtc_uninit':
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:129:9: error: array subscript <unknown> is outside array bounds of 'drv_rtc_cb_t[0]' [-Werror=array-bounds=]
+  129 |     m_cb[p_instance->instance_id].state = NRFX_DRV_STATE_UNINITIALIZED;
+      |     ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/timer/drv_rtc.c:75:26: note: while referencing 'm_cb'
+   75 | static drv_rtc_cb_t      m_cb[DRV_RTC_ENABLED_COUNT];
+      |                          ^~~~
+cc1.exe: all warnings being treated as errors
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.c:78:6: error: #warning Please select NRF_CLOCK_LF_ACCURACY_500_PPM when using NRF_CLOCK_LF_SRC_RC [-Werror=cpp]
+   78 |     #warning Please select NRF_CLOCK_LF_ACCURACY_500_PPM when using NRF_CLOCK_LF_SRC_RC
+      |      ^~~~~~~
+cc1.exe: all warnings being treated as errors
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c: In function 'nrf_sdh_ble_default_cfg_set':
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:128:57: error: 'NRF_SDH_BLE_GAP_EVENT_LENGTH' undeclared (first use in this function); did you mean 'NRF_SDH_BLE_GAP_DATA_LENGTH'?
+  128 |     ble_cfg.conn_cfg.params.gap_conn_cfg.event_length = NRF_SDH_BLE_GAP_EVENT_LENGTH;
+      |                                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                         NRF_SDH_BLE_GAP_DATA_LENGTH
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:128:57: note: each undeclared identifier is reported only once for each function it appears in
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:183:53: error: 'NRF_SDH_BLE_GATTS_ATTR_TAB_SIZE' undeclared (first use in this function); did you mean 'NRF_SDH_BLE_GATT_MAX_MTU_SIZE'?
+  183 |     ble_cfg.gatts_cfg.attr_tab_size.attr_tab_size = NRF_SDH_BLE_GATTS_ATTR_TAB_SIZE;
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                                                     NRF_SDH_BLE_GATT_MAX_MTU_SIZE
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:194:57: error: 'NRF_SDH_BLE_SERVICE_CHANGED' undeclared (first use in this function)
+  194 |     ble_cfg.gatts_cfg.service_changed.service_changed = NRF_SDH_BLE_SERVICE_CHANGED;
+      |                                                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/util/sdk_common.h:61,
+                 from C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:41:
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c: At top level:
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:320:49: error: 'NRF_SDH_BLE_STACK_OBSERVER_PRIO' undeclared here (not in a function); did you mean 'NRF_SDH_STACK_OBSERVER'?
+  320 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_ble_evts_poll, NRF_SDH_BLE_STACK_OBSERVER_PRIO) =
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:320:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  320 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_ble_evts_poll, NRF_SDH_BLE_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:23: error: 'NRF_SDH_STACK_OBSERVER_PRIO_LEVELS' undeclared here (not in a function); did you mean 'NRF_SDH_STACK_OBSERVER'?
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:320:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  320 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_ble_evts_poll, NRF_SDH_BLE_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:320:49: error: expression in static assertion is not an integer
+  320 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_ble_evts_poll, NRF_SDH_BLE_STACK_OBSERVER_PRIO) =
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.c:320:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  320 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_ble_evts_poll, NRF_SDH_BLE_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/util/sdk_common.h:61,
+                 from C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:41:
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:112:49: error: 'NRF_SDH_SOC_STACK_OBSERVER_PRIO' undeclared here (not in a function); did you mean 'NRF_SDH_STACK_OBSERVER'?
+  112 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_soc_evts_poll, NRF_SDH_SOC_STACK_OBSERVER_PRIO) =
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:112:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  112 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_soc_evts_poll, NRF_SDH_SOC_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:23: error: 'NRF_SDH_STACK_OBSERVER_PRIO_LEVELS' undeclared here (not in a function); did you mean 'NRF_SDH_STACK_OBSERVER'?
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:112:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  112 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_soc_evts_poll, NRF_SDH_SOC_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:112:49: error: expression in static assertion is not an integer
+  112 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_soc_evts_poll, NRF_SDH_SOC_STACK_OBSERVER_PRIO) =
+      |                                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh.h:213:1: note: in expansion of macro 'STATIC_ASSERT'
+  213 | STATIC_ASSERT(_prio < NRF_SDH_STACK_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");                 \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_soc.c:112:1: note: in expansion of macro 'NRF_SDH_STACK_OBSERVER'
+  112 | NRF_SDH_STACK_OBSERVER(m_nrf_sdh_soc_evts_poll, NRF_SDH_SOC_STACK_OBSERVER_PRIO) =
+      | ^~~~~~~~~~~~~~~~~~~~~~
+In file included from C:/nRF5_SDK_17.1.0/components/ble/ble_services/ble_hids/ble_hids.c:46:
+C:/nRF5_SDK_17.1.0/components/ble/ble_services/ble_hids/ble_hids.h:78:10: fatal error: ble_link_ctx_manager.h: No such file or directory
+   78 | #include "ble_link_ctx_manager.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:83:53: error: 'PM_MAX_REGISTRANTS' undeclared here (not in a function)
+   83 | static pm_evt_handler_t              m_evt_handlers[PM_MAX_REGISTRANTS];/**< The subscribers to Peer Manager events, as registered through @ref pm_register. */
+      |                                                     ^~~~~~~~~~~~~~~~~~
+In file included from C:/nRF5_SDK_17.1.0/components/libraries/util/sdk_common.h:61,
+                 from C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:40:
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:356:42: error: 'PM_BLE_OBSERVER_PRIO' undeclared here (not in a function)
+  356 | NRF_SDH_BLE_OBSERVER(m_ble_evt_observer, PM_BLE_OBSERVER_PRIO, ble_evt_handler, NULL);
+      |                                          ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.h:84:1: note: in expansion of macro 'STATIC_ASSERT'
+   84 | STATIC_ASSERT(_prio < NRF_SDH_BLE_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");             \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:356:1: note: in expansion of macro 'NRF_SDH_BLE_OBSERVER'
+  356 | NRF_SDH_BLE_OBSERVER(m_ble_evt_observer, PM_BLE_OBSERVER_PRIO, ble_evt_handler, NULL);
+      | ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.h:84:23: error: 'NRF_SDH_BLE_OBSERVER_PRIO_LEVELS' undeclared here (not in a function); did you mean 'NRF_SDH_BLE_OBSERVERS'?
+   84 | STATIC_ASSERT(_prio < NRF_SDH_BLE_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");             \
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.h:84:1: note: in expansion of macro 'STATIC_ASSERT'
+   84 | STATIC_ASSERT(_prio < NRF_SDH_BLE_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");             \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:356:1: note: in expansion of macro 'NRF_SDH_BLE_OBSERVER'
+  356 | NRF_SDH_BLE_OBSERVER(m_ble_evt_observer, PM_BLE_OBSERVER_PRIO, ble_evt_handler, NULL);
+      | ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:356:42: error: expression in static assertion is not an integer
+  356 | NRF_SDH_BLE_OBSERVER(m_ble_evt_observer, PM_BLE_OBSERVER_PRIO, ble_evt_handler, NULL);
+      |                                          ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:242:62: note: in definition of macro '_SELECT_ASSERT_FUNC'
+  242 | #define _SELECT_ASSERT_FUNC(x, EXPR, MSG, ASSERT_MACRO, ...) ASSERT_MACRO
+      |                                                              ^~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/libraries/util/app_util.h:258:25: note: in expansion of macro 'STATIC_ASSERT_MSG'
+  258 |                         STATIC_ASSERT_MSG(__VA_ARGS__),
+        \
+      |                         ^~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/softdevice/common/nrf_sdh_ble.h:84:1: note: in expansion of macro 'STATIC_ASSERT'
+   84 | STATIC_ASSERT(_prio < NRF_SDH_BLE_OBSERVER_PRIO_LEVELS, "Priority level unavailable.");             \
+      | ^~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:356:1: note: in expansion of macro 'NRF_SDH_BLE_OBSERVER'
+  356 | NRF_SDH_BLE_OBSERVER(m_ble_evt_observer, PM_BLE_OBSERVER_PRIO, ble_evt_handler, NULL);
+      | ^~~~~~~~~~~~~~~~~~~~
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager.c:83:38: error: 'm_evt_handlers' defined but not used [-Werror=unused-variable]
+   83 | static pm_evt_handler_t              m_evt_handlers[PM_MAX_REGISTRANTS];/**< The subscribers to Peer Manager events, as registered through @ref pm_register. */
+      |                                      ^~~~~~~~~~~~~~
+cc1.exe: all warnings being treated as errors
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/peer_manager_handler.c:49:10: fatal error: fds.h: No such file or directory
+   49 | #include "fds.h"
+      |          ^~~~~~~
+compilation terminated.
+In file included from C:/nRF5_SDK_17.1.0/components/ble/peer_manager/pm_buffer.c:42:
+C:/nRF5_SDK_17.1.0/components/ble/peer_manager/pm_buffer.h:46:10: fatal error: nrf_atflags.h: No such file or directory
+   46 | #include "nrf_atflags.h"
+      |          ^~~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:133: _build/nrf52840_xxaa.out] Error 1
